@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daily Payment Tracker - WhatsApp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Daily Payment Tracker</h1>
+    <div class="settings">
+      <input type="text" id="phone" placeholder="Enter your WhatsApp number (+countrycode...)" />
+      <button onclick="saveSettings()">Save Settings</button>
+    </div>
+    <div class="person-list" id="personList"></div>
+    <div class="total-display" id="totalDisplay"></div>
+    <div class="add-person">
+      <input type="text" id="newPerson" placeholder="Add new person" />
+      <button onclick="addPerson()">Add Person</button>
+    </div>
+    <br>
+    <button onclick="sendSummary(getTodayKey())">Send Summary Now (WhatsApp)</button>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
